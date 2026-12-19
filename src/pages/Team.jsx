@@ -39,7 +39,7 @@ const COFOUNDERS = [
   { initials: 'SG', name: 'Shivam Giri' },
   { initials: 'DS', name: 'Dhinesh S' },
   { initials: 'TR', name: 'Thungeshwaran R' },
-  { initials: 'RS', name: 'Ragularaj S' },
+  { initials: 'RS', name: 'Ragulraj S' },
 ];
 
 const JOIN_TILES = [

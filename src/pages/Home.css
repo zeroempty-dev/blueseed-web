@@ -176,6 +176,10 @@
   height: 48px; width: auto; max-width: 220px;
   display: block; margin-bottom: 16px;
 }
+.cc-tagline {
+  font-family: var(--sans); font-style: italic; font-weight: 400;
+  font-size: 1.05rem; line-height: 1.5; color: var(--gold); margin: 0 0 12px;
+}
 .cc-desc { font-size: 0.88rem; line-height: 1.78; color: var(--ink-mid); max-width: 520px; }
 
 .cc-right { display: flex; justify-content: flex-end; }

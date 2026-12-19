@@ -77,10 +77,31 @@ export default function Home() {
           </div>
           <div className="cc-body">
             <img src="/zeroempty-logo.svg" alt="ZeroEmpty" className="cc-logo" />
+            <p className="cc-tagline">No more empty returns.</p>
             <p className="cc-desc">Intelligent freight matching and routing — connecting cargo owners with carriers through real-time visibility, smarter capacity utilization, and zero wasted runs.</p>
           </div>
           <div className="cc-right">
             <a href="https://zeroempty.in/" target="_blank" rel="noopener noreferrer" className="cc-link">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" strokeWidth="1.5">
+                <path d="M4 11h14M11 4l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div className="company-card reveal rd2">
+          <div className="cc-left">
+            <div className="cc-badge">02</div>
+            <div className="cc-meta">
+              <span className="cc-sector">Personal Finance</span>
+            </div>
+          </div>
+          <div className="cc-body">
+            <h3 className="cc-name">Money Ranger</h3>
+            <p className="cc-tagline">Your money, quietly in order.</p>
+            <p className="cc-desc">One app for all your finances — see where every rupee goes, then split bills with friends and groups in a tap, with clear balances and no awkward reminders.</p>
+          </div>
+          <div className="cc-right">
+            <a href="#companies" className="cc-link" aria-label="Money Ranger">
               <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" strokeWidth="1.5">
                 <path d="M4 11h14M11 4l7 7-7 7"/>
               </svg>
@@ -115,7 +136,7 @@ export default function Home() {
       <section className="numbers-section">
         <div className="numbers-grid">
           {[
-            { val: '01',   sub: 'Portfolio',    label: 'Companies' },
+            { val: '02',   sub: 'Portfolio',    label: 'Companies' },
             { val: '2026', sub: 'Year',          label: 'Founded' },
             { val: '∞',    sub: 'Potential in',  label: 'Every Seed' },
           ].map((n, i) => (
